@@ -1,0 +1,17 @@
+# Environments
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Downloaded dataset and model checkpoints
+data/
+experiments/checkpoints/
+*.pt
+*.pth
+
+# Local editor and system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

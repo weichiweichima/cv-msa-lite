@@ -1,0 +1,33 @@
+{
+  "run_name": "plain_ce_seed2027",
+  "model": "plain_ce",
+  "spec": {
+    "name": "plain_ce",
+    "architecture": "plain",
+    "use_multiscale": false,
+    "use_attention": false,
+    "label_smoothing": 0.0
+  },
+  "parameters": 1185066,
+  "epochs": 30,
+  "batch_size": 256,
+  "optimizer": "SGD",
+  "momentum": 0.9,
+  "nesterov": true,
+  "lr": 0.05,
+  "weight_decay": 0.0005,
+  "warmup_epochs": 5,
+  "label_smoothing": 0.0,
+  "seed": 2027,
+  "split": {
+    "train": 45000,
+    "validation": 5000,
+    "test": 10000
+  },
+  "augmentation": "RandomCrop(32,padding=4,reflect) + RandomHorizontalFlip(0.5)",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "python": "3.12.14",
+  "amp": true
+}

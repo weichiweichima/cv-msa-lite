@@ -1,0 +1,50 @@
+{
+  "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "timestamp": "2026-12-29 23:10:14",
+  "results": {
+    "plain_ce": {
+      "parameters": 1185066,
+      "model_size_mb_fp32": 4.520668029785156,
+      "latency_ms_batch1": 1.0658480834960937,
+      "peak_inference_memory_mb": 16.4111328125
+    },
+    "plain_ls": {
+      "parameters": 1185066,
+      "model_size_mb_fp32": 4.520668029785156,
+      "latency_ms_batch1": 1.0196792602539062,
+      "peak_inference_memory_mb": 16.4111328125
+    },
+    "res_single": {
+      "parameters": 1092650,
+      "model_size_mb_fp32": 4.168128967285156,
+      "latency_ms_batch1": 1.910855712890625,
+      "peak_inference_memory_mb": 15.6376953125
+    },
+    "ms_noattn": {
+      "parameters": 1092650,
+      "model_size_mb_fp32": 4.168128967285156,
+      "latency_ms_batch1": 2.2204595947265626,
+      "peak_inference_memory_mb": 14.310546875
+    },
+    "single_attn": {
+      "parameters": 1109132,
+      "model_size_mb_fp32": 4.2310028076171875,
+      "latency_ms_batch1": 2.7060052490234376,
+      "peak_inference_memory_mb": 15.70068359375
+    },
+    "msa_lite": {
+      "parameters": 1109132,
+      "model_size_mb_fp32": 4.2310028076171875,
+      "latency_ms_batch1": 2.948754679361979,
+      "peak_inference_memory_mb": 14.37353515625
+    },
+    "tune_msa05": {
+      "parameters": 1109132,
+      "model_size_mb_fp32": 4.2310028076171875,
+      "latency_ms_batch1": 2.653525797526042,
+      "peak_inference_memory_mb": 14.37353515625
+    }
+  }
+}

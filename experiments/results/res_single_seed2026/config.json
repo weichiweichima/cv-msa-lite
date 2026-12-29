@@ -1,0 +1,33 @@
+{
+  "run_name": "res_single_seed2026",
+  "model": "res_single",
+  "spec": {
+    "name": "res_single",
+    "architecture": "lite",
+    "use_multiscale": false,
+    "use_attention": false,
+    "label_smoothing": 0.1
+  },
+  "parameters": 1092650,
+  "epochs": 30,
+  "batch_size": 256,
+  "optimizer": "SGD",
+  "momentum": 0.9,
+  "nesterov": true,
+  "lr": 0.05,
+  "weight_decay": 0.0005,
+  "warmup_epochs": 5,
+  "label_smoothing": 0.1,
+  "seed": 2026,
+  "split": {
+    "train": 45000,
+    "validation": 5000,
+    "test": 10000
+  },
+  "augmentation": "RandomCrop(32,padding=4,reflect) + RandomHorizontalFlip(0.5)",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "python": "3.12.14",
+  "amp": true
+}
