@@ -27,13 +27,13 @@ REPORT.mkdir(parents=True, exist_ok=True)
 EQ_DIR.mkdir(parents=True, exist_ok=True)
 DOCX_PATH = REPORT / "正文_计算机学报格式.docx"
 
-GITHUB_URL = "https://github.com/your-github-id/cv-msa-lite"
+GITHUB_URL = "https://github.com/weichiweichima/cv-msa-lite"
 TITLE_CN = "融合多尺度注意力与标签平滑的轻量级图像分类方法"
 TITLE_EN = "A Lightweight Image Classification Method Combining Multi-Scale Attention and Label Smoothing"
 AUTHOR = "马伟驰"
 AFF_CN = "江苏师范大学 计算机科学与技术学院 徐州 221116 中国"
 AFF_EN = "School of Computer Science and Technology, Jiangsu Normal University, Xuzhou 221116, China"
-EMAIL = "your-email@example.com"
+EMAIL = "225221717@qq.com"
 BLACK = RGBColor(0, 0, 0)
 
 
@@ -444,7 +444,7 @@ p0.paragraph_format.space_after = Pt(0)
 p0.paragraph_format.line_spacing = Pt(11)
 p0.paragraph_format.tab_stops.add_tab_stop(Cm(8.5), WD_TAB_ALIGNMENT.CENTER)
 p0.paragraph_format.tab_stops.add_tab_stop(Cm(17.0), WD_TAB_ALIGNMENT.RIGHT)
-r = p0.add_run("第 ?? 卷  第 ?? 期\t课程设计论文\tVol. ??  No. ??")
+r = p0.add_run("江苏师范大学\t课程设计论文\t2026 年 12 月")
 set_font(r, east="宋体", size=9)
 p1 = fph.add_paragraph()
 p1.paragraph_format.space_before = Pt(0)
@@ -452,7 +452,7 @@ p1.paragraph_format.space_after = Pt(0)
 p1.paragraph_format.line_spacing = Pt(11)
 p1.paragraph_format.tab_stops.add_tab_stop(Cm(8.5), WD_TAB_ALIGNMENT.CENTER)
 p1.paragraph_format.tab_stops.add_tab_stop(Cm(17.0), WD_TAB_ALIGNMENT.RIGHT)
-r = p1.add_run("2026 年 12 月\tXXX\tDec. 2026")
+r = p1.add_run("计算机视觉课程设计\tMSA-LiteNet\tDec. 2026")
 set_font(r, east="宋体", size=9)
 bottom_border(p1, "8")
 
@@ -815,14 +815,9 @@ for ref in references:
     pf.first_line_indent = Cm(-0.42)
     pf.space_before = Pt(0)
     pf.space_after = Pt(0.5)
-    pf.line_spacing = Pt(10.5)
+    pf.line_spacing = Pt(10.0)
     r = p.add_run(ref)
     set_font(r, east="宋体", size=8.5)
-
-p = add_paragraph(doc, "附录A  代码与数据可复现说明", east="黑体", size=10.5, bold=True,
-                  align=WD_ALIGN_PARAGRAPH.LEFT, first_indent=None,
-                  before=8, after=3, line=14.5, keep=True)
-add_paragraph(doc, "本文全部代码整理在项目根目录的src/、scripts/、experiments/与report/中，GitHub占位地址为" + GITHUB_URL + "（提交前请替换为实际仓库地址）。数据下载地址为https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz，代码也可通过torchvision自动下载。复现主实验可执行：python scripts/run_experiments.py --epochs 30，随后执行python scripts/make_figures.py、python scripts/benchmark.py与python scripts/summarize_results.py。训练日志、预测概率、混淆矩阵与图表均由脚本自动生成。", east="宋体", size=8.5, line=11)
 
 # Ensure final section properties remain two-column.
 for sec in doc.sections:
@@ -830,6 +825,7 @@ for sec in doc.sections:
 
 doc.save(DOCX_PATH)
 print(f"saved {DOCX_PATH}")
+
 
 
 

@@ -102,7 +102,7 @@ table.alignment = WD_TABLE_ALIGNMENT.CENTER
 table.autofit = False
 widths = [Cm(3.6), Cm(8.6)]
 labels = ["学    院", "专    业", "班    级", "学    号", "姓    名", "指导教师", "完成日期"]
-values = ["计算机科学与技术学院", "", "", "", "马伟驰", "", "2026 年 12 月"]
+values = ["计算机科学与技术学院", "人工智能", "2班", "1032012626129", "马伟驰", "赵礼", "2026 年 12 月"]
 for i, (label, value) in enumerate(zip(labels, values)):
     row = table.rows[i]
     row.height = Cm(1.05)
